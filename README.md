@@ -1,4 +1,4 @@
-<p align="center"><img src="./assets/portada-puerta.png" alt="wrbycker La Puerta. Software, IA y creatividad en dos espacios. Control Center · Universe · Criterio humano" width="100%"></p>
+<p align="center"><img src="./assets/cover-la-puerta.png" alt="wrbycker La Puerta. Software, IA y creatividad en dos espacios. Control Center · Universe · Criterio humano" width="100%"></p>
 
 # wrbycker · Puerta principal
 
@@ -40,4 +40,4 @@ wrbycker is an independent brand by Jael that brings together software, AI and c
 
 ---
 
-<p align="center"><img src="./assets/firma-wrbycker.png" alt="WrBycker · Filosofía de creación. Creamos desde ambos lados de la experiencia. Una filosofía. Múltiples formas de crear. Created by Jael" width="70%"></p>
+<p align="center"><img src="./assets/wrbycker-filosofia-footer.png" alt="WrBycker · Filosofía de creación. Creamos desde ambos lados de la experiencia. Una filosofía. Múltiples formas de crear. Created by Jael · WrBycker" width="100%"></p>

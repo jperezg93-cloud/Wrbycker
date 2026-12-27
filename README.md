@@ -14,7 +14,7 @@ Puerta principal del ecosistema wrbycker: la entrada a la marca, donde una misma
 
 ## Entrar
 
-- [Puerta principal](https://sites.google.com/view/wrbycker)
+- [Puerta principal](https://jperezg93-cloud.github.io/Wrbycker/)
 
 ## Licencia
 

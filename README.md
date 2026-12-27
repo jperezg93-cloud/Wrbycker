@@ -16,6 +16,8 @@ Puerta principal del ecosistema wrbycker: la entrada a la marca, donde una misma
 
 - [Puerta principal](https://jperezg93-cloud.github.io/Wrbycker/)
 
+<a href="https://lounge.ai/@jperezg93-cloud"><img src="https://lounge.ai/api/badge/jperezg93-cloud" alt="Jael Perez on AI Lounge" height="28"></a>
+
 ## Licencia
 
 Este repositorio se distribuye bajo la licencia MIT. Consulta [LICENSE](LICENSE).
